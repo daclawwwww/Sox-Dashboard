@@ -1,78 +1,77 @@
 {
-  "asof": "2026-11-27",
-  "generated_utc": "2026-11-28T03:59:07.793129+00:00",
+  "asof": "2026-11-30",
+  "generated_utc": "2026-12-01T10:58:33.546643+00:00",
   "source": "yfinance adjusted daily closes",
   "watchlist": [
     {
       "ticker": "SOXL",
-      "close": 36.57,
-      "day_pct": 14.21,
-      "week_pct": -19.27,
-      "drawdown_63_pct": -77.74
+      "close": 39.6,
+      "day_pct": 8.29,
+      "week_pct": 28.24,
+      "drawdown_63_pct": -75.89
     },
     {
       "ticker": "SOXX",
-      "close": 134.07,
-      "day_pct": 4.76,
-      "week_pct": -2.81,
-      "drawdown_63_pct": -31.77
+      "close": 137.91,
+      "day_pct": 2.86,
+      "week_pct": 11.76,
+      "drawdown_63_pct": -29.82
     },
     {
       "ticker": "SPY",
-      "close": 728.32,
-      "day_pct": 1.62,
-      "week_pct": 1.74,
-      "drawdown_63_pct": -6.52
+      "close": 732.92,
+      "day_pct": 0.63,
+      "week_pct": 6.25,
+      "drawdown_63_pct": -5.93
     },
     {
       "ticker": "NVDA",
-      "close": 150.49,
-      "day_pct": 0.8,
-      "week_pct": 3.09,
-      "drawdown_63_pct": -37.1
+      "close": 152.55,
+      "day_pct": 1.37,
+      "week_pct": 21.52,
+      "drawdown_63_pct": -36.24
     },
     {
       "ticker": "MU",
-      "close": 646.95,
-      "day_pct": 7.6,
-      "week_pct": -6.3,
-      "drawdown_63_pct": -41.04
+      "close": 690.46,
+      "day_pct": 6.73,
+      "week_pct": 16.14,
+      "drawdown_63_pct": -37.07
     },
     {
       "ticker": "AMD",
-      "close": 424.54,
-      "day_pct": 4.56,
-      "week_pct": -13.22,
-      "drawdown_63_pct": -34.63
+      "close": 427.78,
+      "day_pct": 0.76,
+      "week_pct": 0.8,
+      "drawdown_63_pct": -34.13
     },
     {
       "ticker": "AVGO",
-      "close": 312.34,
-      "day_pct": 3.82,
-      "week_pct": -9.9,
-      "drawdown_63_pct": -17.04
+      "close": 324.3,
+      "day_pct": 3.83,
+      "week_pct": 6.53,
+      "drawdown_63_pct": -13.87
     },
     {
       "ticker": "TSM",
-      "close": 353.34,
-      "day_pct": 3.21,
-      "week_pct": 0.36,
-      "drawdown_63_pct": -27.27
+      "close": 365.37,
+      "day_pct": 3.4,
+      "week_pct": 14.64,
+      "drawdown_63_pct": -24.79
     }
   ],
   "sox_reference": {
     "status": "available",
     "ticker": "^SOX",
-    "asof": "2026-11-27",
-    "close": 9186.71,
+    "asof": "2026-11-30",
+    "close": 9438.71,
     "above_ma50": false,
     "above_ma200": false,
-    "return_20d_pct": -20.24,
+    "return_20d_pct": -11.7,
     "note": "Nasdaq PHLX SOX is independent confirmation only; SOXL tracks the NYSE Semiconductor Index."
   },
   "chart": {
     "soxl": [
-      39.164,
       41.233,
       41.283,
       43.771,
@@ -323,11 +322,12 @@
       43.21,
       32.6,
       32.02,
-      36.57
+      36.57,
+      39.6
     ]
   },
   "signal": {
-    "score": 1,
+    "score": 2,
     "regime": "DEFENSIVE",
     "opportunity": "WAIT / MONITOR",
     "comment": "Predeclared momentum and pullback entry conditions are not met.",
@@ -350,7 +350,7 @@
       {
         "name": "MACD histogram positive",
         "weight": 1,
-        "pass": false
+        "pass": true
       },
       {
         "name": "63-day momentum positive",
@@ -368,10 +368,10 @@
     {
       "sample": "Full period",
       "strategy": "SOXL Buy & hold",
-      "start_date": "2017-09-13",
-      "end_date": "2026-11-27",
-      "total_return_pct": 465.2,
-      "cagr_pct": 20.7,
+      "start_date": "2017-09-18",
+      "end_date": "2026-11-30",
+      "total_return_pct": 452.6,
+      "cagr_pct": 20.5,
       "max_drawdown_pct": -90.5,
       "sharpe": 0.73,
       "exposure_pct": 100.0
@@ -379,43 +379,43 @@
     {
       "sample": "Full period",
       "strategy": "Momentum",
-      "start_date": "2017-09-13",
-      "end_date": "2026-11-27",
-      "total_return_pct": 489.3,
-      "cagr_pct": 21.3,
+      "start_date": "2017-09-18",
+      "end_date": "2026-11-30",
+      "total_return_pct": 432.0,
+      "cagr_pct": 20.0,
       "max_drawdown_pct": -65.3,
-      "sharpe": 0.63,
-      "exposure_pct": 43.4
+      "sharpe": 0.61,
+      "exposure_pct": 43.3
     },
     {
       "sample": "Full period",
       "strategy": "Dip + trend",
-      "start_date": "2017-09-13",
-      "end_date": "2026-11-27",
-      "total_return_pct": -60.4,
-      "cagr_pct": -9.6,
+      "start_date": "2017-09-18",
+      "end_date": "2026-11-30",
+      "total_return_pct": -59.0,
+      "cagr_pct": -9.3,
       "max_drawdown_pct": -84.0,
       "sharpe": 0.05,
-      "exposure_pct": 19.7
+      "exposure_pct": 19.6
     },
     {
       "sample": "Full period",
       "strategy": "Momentum + dip",
-      "start_date": "2017-09-13",
-      "end_date": "2026-11-27",
-      "total_return_pct": 87.8,
-      "cagr_pct": 7.1,
+      "start_date": "2017-09-18",
+      "end_date": "2026-11-30",
+      "total_return_pct": 75.2,
+      "cagr_pct": 6.3,
       "max_drawdown_pct": -85.5,
-      "sharpe": 0.47,
-      "exposure_pct": 62.3
+      "sharpe": 0.46,
+      "exposure_pct": 62.1
     },
     {
       "sample": "First 70%",
       "strategy": "SOXL Buy & hold",
-      "start_date": "2017-09-13",
-      "end_date": "2024-02-21",
-      "total_return_pct": 450.0,
-      "cagr_pct": 30.4,
+      "start_date": "2017-09-18",
+      "end_date": "2024-02-23",
+      "total_return_pct": 451.9,
+      "cagr_pct": 30.5,
       "max_drawdown_pct": -90.5,
       "sharpe": 0.77,
       "exposure_pct": 99.9
@@ -423,54 +423,54 @@
     {
       "sample": "First 70%",
       "strategy": "Momentum",
-      "start_date": "2017-09-13",
-      "end_date": "2024-02-21",
-      "total_return_pct": 169.3,
-      "cagr_pct": 16.7,
+      "start_date": "2017-09-18",
+      "end_date": "2024-02-23",
+      "total_return_pct": 143.2,
+      "cagr_pct": 14.8,
       "max_drawdown_pct": -50.8,
-      "sharpe": 0.56,
-      "exposure_pct": 44.2
+      "sharpe": 0.53,
+      "exposure_pct": 44.0
     },
     {
       "sample": "First 70%",
       "strategy": "Dip + trend",
-      "start_date": "2017-09-13",
-      "end_date": "2024-02-21",
-      "total_return_pct": 75.1,
-      "cagr_pct": 9.1,
+      "start_date": "2017-09-18",
+      "end_date": "2024-02-23",
+      "total_return_pct": 81.0,
+      "cagr_pct": 9.7,
       "max_drawdown_pct": -51.6,
-      "sharpe": 0.42,
-      "exposure_pct": 20.5
+      "sharpe": 0.43,
+      "exposure_pct": 20.3
     },
     {
       "sample": "First 70%",
       "strategy": "Momentum + dip",
-      "start_date": "2017-09-13",
-      "end_date": "2024-02-21",
-      "total_return_pct": 324.5,
-      "cagr_pct": 25.2,
+      "start_date": "2017-09-18",
+      "end_date": "2024-02-23",
+      "total_return_pct": 296.1,
+      "cagr_pct": 23.9,
       "max_drawdown_pct": -64.2,
-      "sharpe": 0.67,
-      "exposure_pct": 63.9
+      "sharpe": 0.66,
+      "exposure_pct": 63.6
     },
     {
       "sample": "Last 30% (holdout)",
       "strategy": "SOXL Buy & hold",
-      "start_date": "2024-02-22",
-      "end_date": "2026-11-27",
-      "total_return_pct": 2.8,
-      "cagr_pct": 1.0,
+      "start_date": "2024-02-26",
+      "end_date": "2026-11-30",
+      "total_return_pct": 0.1,
+      "cagr_pct": 0.0,
       "max_drawdown_pct": -89.7,
-      "sharpe": 0.68,
+      "sharpe": 0.67,
       "exposure_pct": 100.0
     },
     {
       "sample": "Last 30% (holdout)",
       "strategy": "Momentum",
-      "start_date": "2024-02-22",
-      "end_date": "2026-11-27",
+      "start_date": "2024-02-26",
+      "end_date": "2026-11-30",
       "total_return_pct": 118.8,
-      "cagr_pct": 32.8,
+      "cagr_pct": 32.9,
       "max_drawdown_pct": -65.3,
       "sharpe": 0.77,
       "exposure_pct": 41.6
@@ -478,24 +478,24 @@
     {
       "sample": "Last 30% (holdout)",
       "strategy": "Dip + trend",
-      "start_date": "2024-02-22",
-      "end_date": "2026-11-27",
+      "start_date": "2024-02-26",
+      "end_date": "2026-11-30",
       "total_return_pct": -77.4,
       "cagr_pct": -41.7,
       "max_drawdown_pct": -80.9,
       "sharpe": -0.67,
-      "exposure_pct": 17.8
+      "exposure_pct": 17.9
     },
     {
       "sample": "Last 30% (holdout)",
       "strategy": "Momentum + dip",
-      "start_date": "2024-02-22",
-      "end_date": "2026-11-27",
+      "start_date": "2024-02-26",
+      "end_date": "2026-11-30",
       "total_return_pct": -55.8,
       "cagr_pct": -25.6,
       "max_drawdown_pct": -85.5,
       "sharpe": 0.15,
-      "exposure_pct": 58.7
+      "exposure_pct": 58.8
     }
   ]
 }
