@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-21",
-  "generated_utc": "2026-12-22T03:22:25.767789+00:00",
+  "generated_utc": "2026-12-23T02:34:44.245324+00:00",
   "source": "yfinance adjusted daily closes",
   "watchlist": [
     {
@@ -368,10 +368,10 @@
     {
       "sample": "Full period",
       "strategy": "SOXL Buy & hold",
-      "start_date": "2017-10-09",
+      "start_date": "2017-10-10",
       "end_date": "2026-12-21",
-      "total_return_pct": 463.2,
-      "cagr_pct": 20.7,
+      "total_return_pct": 452.5,
+      "cagr_pct": 20.5,
       "max_drawdown_pct": -90.5,
       "sharpe": 0.73,
       "exposure_pct": 100.0
@@ -379,21 +379,21 @@
     {
       "sample": "Full period",
       "strategy": "Momentum",
-      "start_date": "2017-10-09",
+      "start_date": "2017-10-10",
       "end_date": "2026-12-21",
-      "total_return_pct": 420.5,
-      "cagr_pct": 19.7,
+      "total_return_pct": 410.6,
+      "cagr_pct": 19.4,
       "max_drawdown_pct": -65.3,
-      "sharpe": 0.61,
+      "sharpe": 0.6,
       "exposure_pct": 42.7
     },
     {
       "sample": "Full period",
       "strategy": "Dip + trend",
-      "start_date": "2017-10-09",
+      "start_date": "2017-10-10",
       "end_date": "2026-12-21",
       "total_return_pct": -64.4,
-      "cagr_pct": -10.6,
+      "cagr_pct": -10.7,
       "max_drawdown_pct": -84.0,
       "sharpe": 0.02,
       "exposure_pct": 19.3
@@ -401,10 +401,10 @@
     {
       "sample": "Full period",
       "strategy": "Momentum + dip",
-      "start_date": "2017-10-09",
+      "start_date": "2017-10-10",
       "end_date": "2026-12-21",
-      "total_return_pct": 48.6,
-      "cagr_pct": 4.4,
+      "total_return_pct": 45.8,
+      "cagr_pct": 4.2,
       "max_drawdown_pct": -85.5,
       "sharpe": 0.44,
       "exposure_pct": 61.2
@@ -412,10 +412,10 @@
     {
       "sample": "First 70%",
       "strategy": "SOXL Buy & hold",
-      "start_date": "2017-10-09",
+      "start_date": "2017-10-10",
       "end_date": "2024-03-15",
-      "total_return_pct": 435.8,
-      "cagr_pct": 29.9,
+      "total_return_pct": 425.6,
+      "cagr_pct": 29.5,
       "max_drawdown_pct": -90.5,
       "sharpe": 0.77,
       "exposure_pct": 99.9
@@ -423,10 +423,10 @@
     {
       "sample": "First 70%",
       "strategy": "Momentum",
-      "start_date": "2017-10-09",
+      "start_date": "2017-10-10",
       "end_date": "2024-03-15",
-      "total_return_pct": 157.3,
-      "cagr_pct": 15.8,
+      "total_return_pct": 152.4,
+      "cagr_pct": 15.5,
       "max_drawdown_pct": -50.8,
       "sharpe": 0.54,
       "exposure_pct": 44.0
@@ -434,7 +434,7 @@
     {
       "sample": "First 70%",
       "strategy": "Dip + trend",
-      "start_date": "2017-10-09",
+      "start_date": "2017-10-10",
       "end_date": "2024-03-15",
       "total_return_pct": 54.2,
       "cagr_pct": 7.0,
@@ -445,10 +445,10 @@
     {
       "sample": "First 70%",
       "strategy": "Momentum + dip",
-      "start_date": "2017-10-09",
+      "start_date": "2017-10-10",
       "end_date": "2024-03-15",
-      "total_return_pct": 257.2,
-      "cagr_pct": 21.9,
+      "total_return_pct": 250.4,
+      "cagr_pct": 21.6,
       "max_drawdown_pct": -64.2,
       "sharpe": 0.63,
       "exposure_pct": 63.2
